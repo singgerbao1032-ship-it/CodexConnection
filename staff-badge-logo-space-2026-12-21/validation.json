@@ -1,0 +1,26 @@
+{
+  "source_size": [
+    1060,
+    1484
+  ],
+  "export_size": [
+    3800,
+    5600
+  ],
+  "date": "2026-12-21",
+  "time": "19:00",
+  "college_corrected": "化学学院",
+  "reserved_logo_slots": 4,
+  "logos_inserted": false,
+  "PDF_pages": 1,
+  "PDF_mm": [
+    76,
+    112
+  ],
+  "PDF_RGB_identical_to_PNG": true,
+  "files_MiB": {
+    "staff-badge-3800x5600.png": 13.13,
+    "staff-badge.pdf": 13.13
+  },
+  "verified": true
+}
