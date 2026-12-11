@@ -1,0 +1,21 @@
+{
+  "reference": "poster-4k-delivery/highres-original-colors/background-original-colors-4k.png",
+  "export_size": [
+    4096,
+    6025
+  ],
+  "local_repair_only": true,
+  "original_pixels_outside_repair_preserved": true,
+  "horse_illustration_original_pixels_preserved": true,
+  "mean_saturation_reference": 0.1126590296626091,
+  "mean_saturation_result": 0.11265022307634354,
+  "mean_saturation_delta": -8.806586265563965e-06,
+  "mean_brightness_delta": 4.416704177856445e-05,
+  "no_global_saturation_boost": true,
+  "PPT_slides": 1,
+  "files_MiB": {
+    "background-original-tones-4096x6025.png": 9.8,
+    "background-original-tones.pptx": 9.84
+  },
+  "validated": true
+}

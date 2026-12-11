@@ -1,3 +1,7 @@
+## 最新：保留原浅淡饱和度 · 清除背景抠字痕迹
+
+[下载高清无字背景PNG与背景版PPT](poster-background-original-tones-2026-12-11)
+
 ## 最新：纸感工作证 · 化学学院 · 预留四院院徽位
 
 [下载修订后的高清PNG与PDF](staff-badge-logo-space-2026-12-21)
